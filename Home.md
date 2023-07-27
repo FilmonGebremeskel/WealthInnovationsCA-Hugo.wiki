@@ -11,9 +11,12 @@ We are using Hugo to create the new wealthinnovations.ca website.
 * [Homebrew](https://docs.brew.sh/Installation)
 * git-scm
 * Dart SASS
-    $ brew install sass/sass/sass
+
+    `$ brew install sass/sass/sass`
+
 * golang
 * [Hugo](https://gohugo.io/)
-   $ go install hugo@latest
+
+   `$ go install hugo@latest`
  
  
