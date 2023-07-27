@@ -3,7 +3,7 @@ Welcome to the WealthInnovationsCA-Hugo wiki!
 We are using Hugo to create the new wealthinnovations.ca website. 
 # Staffing
 * Owner: @FilmonGebremeskel
-* Project Manager: 
+* Project Manager: Claire Crawford
 * Tech Consultant: @ComalDave
 # Prerequisite
 * [Zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH)
