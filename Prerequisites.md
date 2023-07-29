@@ -23,10 +23,17 @@
     git lfs install
 ```
 
-* Dart SASS
+## Dart SASS
     `brew install sass/sass/sass`
-* Git-SCM
-* golang
+
+# Golang
+```zsh
+    cd ~/Documents/GitHub/
+    git clone https://github.com/udhos/update-golang
+    cd update-golang
+    sudo ./update-golang.sh
+```
+
 * [Hugo](https://gohugo.io/)
 
    `go install hugo@latest`
