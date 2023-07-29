@@ -21,15 +21,12 @@
 ``` zsh
     # Update global git config
     git lfs install
-    
-    # Update system git config
-    git lfs install --system
 ```
 
 * Dart SASS
-    `$ brew install sass/sass/sass`
+    `brew install sass/sass/sass`
 * Git-SCM
 * golang
 * [Hugo](https://gohugo.io/)
 
-   `$ go install hugo@latest`
+   `go install hugo@latest`
