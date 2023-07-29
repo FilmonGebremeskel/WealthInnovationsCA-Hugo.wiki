@@ -12,7 +12,7 @@ The programmer is using Linux and UX designer is using macOS.  If you are on Win
 ### IDE 
 While the choice of IDEs is highly personal, we have found Kate reliable and adequate without unexpected difficulties. 
 ### Browser
-Our preferred browser is Arc.
+Our preferred browser is [Arc](https://arc.net).
 ## Before you begin
 Please follow the prerequisites before you begin. Please update your system weekly at a time when the repo is stable.
 # Workflow
