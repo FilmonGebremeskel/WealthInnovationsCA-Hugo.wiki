@@ -2,7 +2,8 @@
 ## ZSH
 * [Zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH)
 ## Oh-My-Zsh
-* [Oh-My-Zsh]([Oh-My-Zsh](https://ohmyz.sh/#install))
+* [Oh-My-Zsh](https://ohmyz.sh/#install)
+## Homebrew
 * [Homebrew](https://docs.brew.sh/Installation)
 ## Git
 ### macOS
@@ -12,7 +13,10 @@
     brew install git-gui
 ```
 ### Linux
-
+```zsh
+    brew install git
+    brew install git-gui
+```
 ## Git-LFS
 ``` zsh
     # Update global git config
