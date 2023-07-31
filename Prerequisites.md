@@ -8,55 +8,60 @@
 ## Git
 ### macOS
 ```sh
-    brew install git
-    sudo port install git
-    brew install git-gui
+brew install git
+sudo port install git
+brew install git-gui
 ```
 ### Linux
 ```sh
-    brew install git
-    brew install git-gui
+brew install git
+brew install git-gui
+sudo apt install xclip
 ```
 ### ssh
 #### Check for existing Key
 ```sh
-    ls -al ~/.ssh
-    # Lists the files in your .ssh directory, if they exist
+ls -al ~/.ssh
+# Lists the files in your .ssh directory, if they exist
 ```
 #### Generating a new Key
 ```sh
+# Set security
+chmod  0700 ~/.ssh
+
 # Generate a new Key
 ssh-keygen -t ed25519 -C "your_email@example.com"
 
 # Check SSH-AGENT is running
 eval "$(ssh-agent -s)"
 
-# Set security
-
-
 # Add the new Key
-ssh-add ~/.ssh/id_ed25519.pub
+ssh-add ~/.ssh/id_ed25519
+
+# copy to clipboard with pbcopy or xclip
+pbcopy ~/.ssh/id_ed25619.pub
+xclip -selection clipboard ~/.ssh/id_ed25519.pub
 ```
 #### Add SSH Key to GitHub
 On your GitHub, under `Settings`, select SSH &GPD Keys. Follow the direction to add your key.
 
 ## Git-LFS
 ``` sh
-    # Update global git config
-    git lfs install
+# Update global git config
+git lfs install
 ```
 
 ## Dart SASS
-    `brew install sass/sass/sass`
+`brew install sass/sass/sass`
 
 # Golang
 ```zsh
-    cd ~/Documents/GitHub/
-    git clone https://github.com/udhos/update-golang
-    cd update-golang
-    sudo ./update-golang.sh
+cd ~/Documents/GitHub/
+git clone https://github.com/udhos/update-golang
+cd update-golang
+sudo ./update-golang.sh
 ```
 
 * [Hugo](https://gohugo.io/)
 
-   `go install hugo@latest`
+`go install hugo@latest`
