@@ -63,5 +63,7 @@ sudo ./update-golang.sh
 ```
 
 * [Hugo](https://gohugo.io/)
-
-`go install hugo@latest`
+```sh
+CGO_ENABLED=1 go install -tags extended github.com/gohugoio/hugo@latest
+hugo version
+```
