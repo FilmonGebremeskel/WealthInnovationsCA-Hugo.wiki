@@ -7,18 +7,41 @@
 * [Homebrew](https://docs.brew.sh/Installation)
 ## Git
 ### macOS
-```zsh
+```sh
     brew install git
     sudo port install git
     brew install git-gui
 ```
 ### Linux
-```zsh
+```sh
     brew install git
     brew install git-gui
 ```
+### ssh
+#### Check for existing Key
+```sh
+    ls -al ~/.ssh
+    # Lists the files in your .ssh directory, if they exist
+```
+#### Generating a new Key
+```sh
+# Generate a new Key
+ssh-keygen -t ed25519 -C "your_email@example.com"
+
+# Check SSH-AGENT is running
+eval "$(ssh-agent -s)"
+
+# Set security
+
+
+# Add the new Key
+ssh-add ~/.ssh/id_ed25519.pub
+```
+#### Add SSH Key to GitHub
+On your GitHub, under `Settings`, select SSH &GPD Keys. Follow the direction to add your key.
+
 ## Git-LFS
-``` zsh
+``` sh
     # Update global git config
     git lfs install
 ```
