@@ -49,7 +49,7 @@ On your GitHub, under `Settings`, select SSH &GPD Keys. Follow the direction to 
 ```sh
 git config --global user.name "FIRST_NAME LAST_NAME"
 git config --global user.email "MY_NAME@example.com"
-print git config to verify identity
+git config -l
 ```
 
 ## Git-LFS
