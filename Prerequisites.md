@@ -45,6 +45,12 @@ xclip -selection clipboard ~/.ssh/id_ed25519.pub
 #### Add SSH Key to GitHub
 On your GitHub, under `Settings`, select SSH &GPD Keys. Follow the direction to add your key.
 
+### git identity
+```sh
+git config --global user.name "FIRST_NAME LAST_NAME"
+git config --global user.email "MY_NAME@example.com"
+```
+
 ## Git-LFS
 ``` sh
 # Update global git config
