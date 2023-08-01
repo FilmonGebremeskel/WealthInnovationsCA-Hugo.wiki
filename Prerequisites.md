@@ -48,6 +48,7 @@ On your GitHub, under `Settings`, select SSH &GPD Keys. Follow the direction to 
 ## Git-LFS
 ``` sh
 # Update global git config
+brew install git-lfs
 git lfs install
 ```
 
