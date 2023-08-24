@@ -75,3 +75,8 @@ sudo ./update-golang.sh
 CGO_ENABLED=1 go install -tags extended github.com/gohugoio/hugo@latest
 hugo version
 ```
+# NodeJS
+```sh
+sudo apt install nodejs npm -y
+sudo npm i -g postcss-cli @fullhuman/postcss-purgecss autoprefixer rtlcss
+```
