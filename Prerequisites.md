@@ -79,5 +79,6 @@ hugo version
 ```sh
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
 nvm install node
-sudo npm i -g postcss-cli @fullhuman/postcss-purgecss autoprefixer rtlcss
+nvm install-latest-npm
+npm i -g postcss-cli @fullhuman/postcss-purgecss autoprefixer rtlcss
 ```
