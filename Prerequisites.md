@@ -77,6 +77,6 @@ hugo version
 ```
 # NodeJS
 ```sh
-sudo apt install nodejs npm -y
+brew install nodejs
 sudo npm i -g postcss-cli @fullhuman/postcss-purgecss autoprefixer rtlcss
 ```
