@@ -77,6 +77,7 @@ hugo version
 ```
 # NodeJS
 ```sh
-brew install nodejs
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
+nvm install node
 sudo npm i -g postcss-cli @fullhuman/postcss-purgecss autoprefixer rtlcss
 ```
