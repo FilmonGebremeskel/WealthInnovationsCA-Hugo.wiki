@@ -3,7 +3,7 @@ System updates should be applied at least weekly while the repo is stable. Repo 
 ## System Updates
 ### on MacOS
 ```sh
-
+sudo softwareupdate -i -a -R
 ```
 ### on Linux
 ```sh
