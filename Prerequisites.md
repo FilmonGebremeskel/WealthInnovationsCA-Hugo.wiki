@@ -9,13 +9,13 @@
 ### macOS
 ```sh
 brew install git
-sudo port install git
-brew install git-gui
+# sudo port install git
+brew install git-gui gh
 ```
 ### Linux
 ```sh
 brew install git
-brew install git-gui
+brew install git-gui gh
 sudo apt install xclip
 ```
 ### ssh
